@@ -8,3 +8,27 @@
     height: 100%;
     object-fit: cover;
 }
+
+/* พื้นหลัง dropdown */
+.navbar .dropdown-menu {
+    background-color: #d1e7dd;   /* เขียวอ่อนใกล้ success-subtle */
+    border: none;
+}
+
+/* ตัว item */
+.navbar .dropdown-item {
+    color: #0f5132;
+}
+
+/* hover / focus */
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+    background-color: #badbcc;
+    color: #0f5132;
+}
+
+/* item ที่ active */
+.navbar .dropdown-item.active {
+    background-color: #198754;
+    color: #fff;
+}
